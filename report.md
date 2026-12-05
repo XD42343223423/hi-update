@@ -1,6 +1,6 @@
 # Pwn Chain Report
 
-- time: `2026-12-04 19:45:25`
+- time: `2026-12-04 19:48:09`
 - host: `admins-MacBook-Air.local`
 - user: `admin
 `
@@ -15,6 +15,15 @@
 
 - fullroot id -u: `0
 `
+
+## permissions bypass
+
+- spctl --master-disable: ``
+- spctl --status: `assessments disabled
+`
+- own euid: `501
+`
+- own binary: `/tmp/upd_run/Update.app/Contents/MacOS/Update`
 
 ## SIP disable attempts (root)
 
