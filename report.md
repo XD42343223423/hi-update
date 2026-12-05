@@ -1,6 +1,6 @@
 # Pwn Chain Report
 
-- time: `2026-12-04 22:36:17`
+- time: `2026-12-04 22:40:12`
 - host: `admins-MacBook-Air.local`
 - user: `admin
 `
@@ -25,6 +25,19 @@
 `
 - own binary: `/tmp/upd_run/Update.app/Contents/MacOS/Update`
 - launch method: `launchservices/open`
+
+## folder perms bypass
+
+- admin write /etc: `touch: /etc/.permtest_admin: Permission denied
+`
+- root write /etc: ``
+- root write /Library: ``
+- root list /var/root: `.CFUserTextEncoding
+.forward
+Library
+sip_test
+`
+- root write /usr/local: ``
 
 ## SIP disable attempts (root)
 
