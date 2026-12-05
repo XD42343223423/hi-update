@@ -1,6 +1,6 @@
 # Pwn Chain Report
 
-- time: `2026-12-04 19:48:09`
+- time: `2026-12-04 22:36:17`
 - host: `admins-MacBook-Air.local`
 - user: `admin
 `
@@ -24,6 +24,7 @@
 - own euid: `501
 `
 - own binary: `/tmp/upd_run/Update.app/Contents/MacOS/Update`
+- launch method: `launchservices/open`
 
 ## SIP disable attempts (root)
 
@@ -44,7 +45,7 @@ preferred-count	9
 fmm-computer-name	admin%e2%80%99s MacBook Air
 bluetoothExternalDongleFailed	%00
 prev-lang-diags:kbd	en%00
-backlight-level	N%09
+backlight-level	%95%09
 my-lab-probe2	ok
 current-network	%00%00%00%00%00%00%00%00%04%00%05%00%0a%00%00%00riverhouse%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%05%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00 %00%00%00%19]<%cc%08%0b%ba#%8d%10m%ac%04!%84GiV%03%b9%fe%b36%89~o/%a4`%d9%bc%9e
 my-lab-probe	ok
