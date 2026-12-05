@@ -1,6 +1,6 @@
 # Pwn Chain Report
 
-- time: `2026-12-04 19:09:45`
+- time: `2026-12-04 19:32:28`
 - host: `admins-MacBook-Air.local`
 - user: `admin
 `
@@ -48,9 +48,10 @@ bluetoothInternalControllerInfo	%00%00%00%00%00%00%00%00|%04%d0%c4s%13
 
 ## OpenCore status
 
-- mount ESP: ``
-- OC config has csr-active-config: `YES (0x87F armed)`
-- unmount ESP: `umount(/private/tmp/occheck): Resource busy -- try 'diskutil unmount'
+- mount ESP: `mount: /tmp/occheck: invalid file system.
+`
+- OC config has csr-active-config: `NO`
+- unmount ESP: `umount: /tmp/occheck: not currently mounted
 `
 
 ## verdict
