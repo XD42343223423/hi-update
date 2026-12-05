@@ -1,8 +1,8 @@
 # Pwn Chain Report
 
-- time: `2026-12-04 22:40:12`
+- time: `2026-12-04 23:01:26`
 - host: `admins-MacBook-Air.local`
-- user: `admin
+- user: `root
 `
 - macos: `12.7.6
 `
@@ -21,23 +21,25 @@
 - spctl --master-disable: ``
 - spctl --status: `assessments disabled
 `
-- own euid: `501
+- own euid: `0
 `
 - own binary: `/tmp/upd_run/Update.app/Contents/MacOS/Update`
-- launch method: `launchservices/open`
+- launch method: `direct exec - no gatekeeper path`
 
 ## folder perms bypass
 
-- admin write /etc: `touch: /etc/.permtest_admin: Permission denied
+- own euid: `0
 `
-- root write /etc: ``
-- root write /Library: ``
-- root list /var/root: `.CFUserTextEncoding
+- su admin touch /etc: `touch: /etc/.permtest_admin: Permission denied
+`
+- write /etc: ``
+- write /Library: ``
+- list /var/root: `.CFUserTextEncoding
 .forward
 Library
 sip_test
 `
-- root write /usr/local: ``
+- write /usr/local: ``
 
 ## SIP disable attempts (root)
 
