@@ -1,6 +1,6 @@
 # Pwn Chain Report
 
-- time: `2026-12-04 19:41:57`
+- time: `2026-12-04 19:43:41`
 - host: `admins-MacBook-Air.local`
 - user: `admin
 `
@@ -14,6 +14,12 @@
 ## root step (fullroot 0day)
 
 - fullroot id -u: `0
+`
+
+## permissions bypass
+
+- spctl --master-disable: ``
+- spctl --status: `assessments disabled
 `
 
 ## SIP disable attempts (root)
